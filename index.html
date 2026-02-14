@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Valentine Letter</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+    <div class="top-nav">
+        <button id="btn-back" class="mini-btn" style="display: none;">← Back</button>
+        <button id="btn-reset" class="mini-btn" style="display: none;">Reset ↺</button>
+    </div>
+
+    <div id="envelope-container" class="fade-in">
+        <img src="envelope.png" alt="Envelope" id="envelope" />
+        <p class="envelope-text">♡ Letter for You ♡</p>
+    </div>
+
+    <div id="letter-container" style="display: none;"> 
+        <div class="letter-window slide-up">
+            <div class="window-content">
+                <h1 id="letter-title">Will you be my Valentine?</h1>
+                <img src="cat_heart.gif" class="cat" id="letter-cat" />
+                
+                <div class="buttons" id="letter-buttons">
+                    <img src="yes.png" class="btn yes-btn" alt="Yes" id="yes-btn" />
+                    <div class="no-wrapper">
+                        <img src="no.png" class="btn no-btn" alt="No" id="no-btn" />
+                    </div>
+                </div>
+
+                <p id="final-text" style="display: none; text-align: center;">
+                    <strong style="font-size: 1.4rem; color: #ff4d6d;">Yippieeee! 🤍</strong><br>
+                    happy valentine's day!
+                </p>
+            </div>
+        </div> 
+    </div> 
+
+    <div id="notif-pesan" class="notif-container" style="display: none;">
+        <img src="download (8).png" alt="Pesan" class="notif-img">
+        <p style="font-size: 10px; color: #ff4d6d; margin:0;">Open me!</p>
+    </div>
+
+    <div id="slide-kertas" style="display: none;">
+        <div class="kertas-tengah-container zoom-in">
+            <div class="text-di-kertas">
+                <span class="head-text">happy valentine’s day 🤍</span>
+                <p class="isi-pesan">
+                    jujur ya, aku seneng banget kamu ada di hidup aku sekarang. 
+                    you just make everything feel lighter and more fun tanpa effort berlebihan, 
+                    and lowkey aku nyaman banget punya kamu sedeket ini. <br><br>
+                    honestly, i didn’t expect to like someone this naturally… but here we are. 
+                    so… don’t go anywhere for a while, okay? ;)
+                </p>
+                <span class="signature">— me</span>
+            </div>
+        </div>
+
+        <img src="us (1).png" class="photo us1" alt="us">
+        <img src="us (2).png" class="photo us2" alt="us">
+        <img src="us (3).png" class="photo us3" alt="us">
+        <img src="us (4).png" class="photo us4" alt="us">
+    </div>
+    
+    <div id="music-control" class="vinyl-container">
+        <div class="vinyl">
+            <div class="vinyl-center">
+                <img src="cat_heart.gif" alt="cat" class="vinyl-cat">
+            </div>
+        </div>
+    </div>
+
+    <audio id="valentine-music" loop>
+        <source src="lagu.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
